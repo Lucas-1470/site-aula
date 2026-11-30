@@ -1,3 +1,7 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap'); /* Roboto */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap'); /* Playfair Display */
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&display=swap'); /* Libre Baskerville */
+
 /* CSS Reset */
 * {
   margin: 0;
@@ -19,8 +23,8 @@
   --cor-fundo-pagina: #f5efe6;
   --cor-fundo-secao: #ffffff;
   --cor-sombra: rgba(0, 0, 0, 0.2);
-  --cor-fonte-escura: #000000;
-  --cor-fonte-clara: #ffffff;
+  --cor-preto: #000000;
+  --cor-branco: #ffffff;
   --cor-fundo-dica: #fff8e1;
   --cor-borda-dica: #f0ad4e;
   --cor-borda-tabela: #e0d3c4;
@@ -42,15 +46,16 @@ main {
 
 body {
   font-family:
-    /*'Wild Words',*/
-    /*Georgia, */Arial, Helvetica, sans-serif;
+    /* Georgia, */
+    "Roboto", 
+    Arial, Helvetica, sans-serif;
   background-color: var(--cor-fundo-pagina);
 }
 
 header {
   background-color: var(--cor-marrom-escuro);
   /* Cor do Fundo */
-  color: var(--cor-fonte-clara);
+  color: var(--cor-branco);
   /* Cor da Face (Fonte) */
   text-align: center;
   /* Alinhamento horizontal */
@@ -63,9 +68,11 @@ header p{
 
 h1 {
   font-size: 60px;
+  font-weight: 900;
   color: var(--cor-marrom-escuro);
   background-color: var(--cor-titulo);
   padding: 10px;
+  font-family: "Libre Baskerville";
 }
 
 p {
@@ -86,7 +93,7 @@ nav {
 }
 
 nav a {
-  color: var(--cor-fonte-clara);
+  color: var(--cor-branco);
   text-decoration: none;
   padding: 8px 14px;
   border-radius: 6px;
@@ -122,6 +129,7 @@ section h2 {
   border-bottom: 3px solid var(--cor-marrom-medio);
   margin-bottom: 15px;
   padding-bottom: 8px;
+  font-family: "Playfair Display";
 }
 
 section p {
@@ -174,7 +182,7 @@ th, td{
 }
 th{
   background-color: var(--cor-marrom-escuro);
-  color: var(--cor-fonte-clara);
+  color: var(--cor-branco);
 }
 
 /* Formatação do formulário */
@@ -196,7 +204,7 @@ form button {
   margin-top: 15px;
   border: none;
   background-color: var(--cor-marrom-medio);
-  color: var(--cor-fonte-clara);
+  color: var(--cor-branco);
   padding: 12px 24px;
   border-radius: 6px;
   cursor: pointer;
@@ -212,17 +220,17 @@ form button:hover {
   text-align: center;
   padding: 40px 20px;
   background: linear-gradient(120deg, var(--cor-marrom-escuro), var(--cor-marrom-medio));
-  color: var(--cor-fonte-clara);
+  color: var(--cor-branco);
 }
 
 #delivery h2 {
   margin-bottom: 10px;
   border-bottom: none;
-  color: var(--cor-fonte-clara);
+  color: var(--cor-branco);
 }
 
 .botao {
-  background-color: var(--cor-fonte-clara);
+  background-color: var(--cor-branco);
   color: var(--cor-marrom-escuro);
   text-decoration: none;
   padding: 15px 30px;
@@ -236,23 +244,13 @@ form button:hover {
   /* background-color: #25D366; WHATSAPP */
 }
 
-@font-face {
-  font-family: 'Wild Words';
-  src: url('Wild-Words-Font/Wild Words Roman.ttf') format('truetype');
-  font-weight: normal;
-  font-style: normal;
-}
 
-@font-face {
-  font-family: 'Wild Words';
-  src: url('Wild-Words-Font/Wild Words Italic.ttf') format('truetype');
-  font-weight: normal;
-  font-style: italic;
-}
 
-@font-face {
-  font-family: 'Wild Words';
-  src: url('Wild-Words-Font/Wild Words Bold Italic.ttf') format('truetype');
-  font-weight: bold;
-  font-style: italic;
+
+
+/* media-query */
+@media (max-width: 600px){
+  nav a{
+    padding: 2px 14px;
+  }
 }

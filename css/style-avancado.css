@@ -119,7 +119,7 @@
     z-index: 1; /* Define a ordem de sobreposição */
 
     background-color: var(--cor-fundo-etiqueta);
-    color: var(--cor-fonte-clara);
+    color: var(--cor-branco);
     padding: 4px 12px;
     border-radius: 15px;
     font-size: 0.8rem;
@@ -171,7 +171,7 @@
     bottom: 0;
     padding: 10px 14px;
     background: linear-gradient(transparent, rgba(59, 43, 34, 0.9));
-    color: var(--cor-fonte-clara);
+    color: var(--cor-branco);
     font-weight: bold;
     transform: translateY(100%);
     transition: transform 0.3s;
@@ -256,7 +256,7 @@ cite{
 /* Formatação do footer */
 footer{
     background-color: var(--cor-marrom-medio);
-    color: var(--cor-fonte-clara);
+    color: var(--cor-branco);
     text-align: center;
     padding: 24px 20px;
     font-size: 0.9rem;
